@@ -1,0 +1,11 @@
+id,product_name,category,discounted_price,original_price,discount_percent,image_path
+PROD-001,Beige Sports,Shoes,2413,4413,45%,Images/Shoe IMages/Biege_Sports.jpeg
+PROD-002,Court Air,Shoes,2324,4324,46%,Images/Shoe IMages/Court_air.jpeg
+PROD-003,Court Low,Shoes,2580,4580,44%,Images/Shoe IMages/Court_low.jpeg
+PROD-004,Beige Sweatshirt,Sweatshirt,1261,3261,61%,Images/Sweatshirt images /Biege_sweathsirt.png
+PROD-005,Black Sweatshirt,Sweatshirt,1256,3256,61%,Images/Sweatshirt images /Black_sweathsirt.png
+PROD-006,Burgundy Sweatshirt,Sweatshirt,1234,3234,62%,Images/Sweatshirt images /Burgundy_sweathsirt.png
+PROD-007,Purple Sweatshirt,Sweatshirt,1387,3387,59%,Images/Sweatshirt images /Purple_sweatshirt.png
+PROD-008,Classic 1,Watch,4103,6103,33%,Images/Wacth images/Classic_1.jpeg
+PROD-009,Phantom 1,Watch,4691,6691,30%,Images/Wacth images/Phantom_1.jpeg
+PROD-010,Phantom 2,Watch,4757,6757,30%,Images/Wacth images/Phantom_2.jpeg

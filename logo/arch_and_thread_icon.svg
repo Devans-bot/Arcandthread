@@ -1,0 +1,21 @@
+<svg viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Diamond accent -->
+  <rect x="56" y="7" width="8" height="8" transform="rotate(45 60 11)" fill="currentColor" />
+  <!-- Upper arc accents -->
+  <path d="M60 22 C72 22, 82 29, 89 39" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M74 10 C84 15, 92 23, 98 32" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+  <!-- Horizontal left guide lines -->
+  <line x1="16" y1="48" x2="36" y2="48" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+  <line x1="12" y1="88" x2="38" y2="88" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+  <!-- Central vertical needle -->
+  <path d="M60 34 C62.5 52, 62.5 72, 60 92 C57.5 72, 57.5 52, 60 34 Z" fill="currentColor" />
+  <!-- Needle eye -->
+  <ellipse cx="60" cy="48" rx="1.6" ry="5" fill="#FFFFFF" opacity="0.25" />
+  <!-- Curved thread passing through needle -->
+  <path d="M36 82 C46 60, 62 42, 86 45" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Right spool structure -->
+  <line x1="88" y1="44" x2="88" y2="88" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="98" y1="44" x2="98" y2="88" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="81" y1="48" x2="105" y2="48" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+  <line x1="80" y1="88" x2="106" y2="88" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+</svg>

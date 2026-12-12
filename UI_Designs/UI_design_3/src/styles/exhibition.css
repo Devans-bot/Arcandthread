@@ -1,0 +1,18 @@
+/* Arch & Thread UI_design_3 — 3D Runway Theater & Kinetic Index */
+
+.at3-root {
+  background-color: #070709;
+  color: #f2efe9;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.at3-serif {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .at3-root {
+    scroll-behavior: auto;
+  }
+}
