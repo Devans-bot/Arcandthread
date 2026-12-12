@@ -14,6 +14,9 @@ export default function VideoCurtain({ reducedMotion }) {
           muted
           loop={!reducedMotion}
           playsInline
+          webkit-playsinline="true"
+          preload="auto"
+          disablePictureInPicture
           className="h-full w-full object-cover"
         />
       </div>
@@ -50,6 +53,9 @@ export default function VideoCurtain({ reducedMotion }) {
                 muted
                 loop={!reducedMotion}
                 playsInline
+                webkit-playsinline="true"
+                preload="auto"
+                disablePictureInPicture
                 className="h-full w-full object-cover"
               />
             </div>

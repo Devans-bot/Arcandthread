@@ -138,6 +138,9 @@ export default function HomePage({
                       muted
                       loop
                       playsInline
+                      webkit-playsinline="true"
+                      preload="auto"
+                      disablePictureInPicture
                       className="aspect-[9/16] w-full object-cover"
                     />
                   </button>

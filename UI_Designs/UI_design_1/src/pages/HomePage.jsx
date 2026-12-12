@@ -157,6 +157,9 @@ export default function HomePage({
                 muted
                 loop={!reducedMotion}
                 playsInline
+                webkit-playsinline="true"
+                preload="auto"
+                disablePictureInPicture
                 poster="/Images/Sweatshirt images /Black_sweathsirt.png"
                 className="aspect-[9/16] max-h-[54vh] w-full object-cover sm:max-h-none sm:object-contain"
               />

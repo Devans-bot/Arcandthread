@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import DesignLoader from "./components/DesignLoader";
+import { initMobileVideoAutoplay } from "./utils/mobileVideoAutoplay";
 import Design1 from "../UI_design_1/src/App.jsx";
 import Design2 from "../UI_design_2/src/App.jsx";
 import Design3 from "../UI_design_3/src/App.jsx";
@@ -104,13 +106,17 @@ export default function App() {
   const [activeTab, setActiveTab] = useState("All");
 
   useEffect(() => {
+    const cleanupAutoplay = initMobileVideoAutoplay();
     const onPopState = () => {
       const hash = window.location.hash.replace("#", "").split("/")[0];
       setActiveDesignId(DESIGNS.some((d) => d.id === hash) ? hash : null);
       window.scrollTo({ top: 0 });
     };
     window.addEventListener("popstate", onPopState);
-    return () => window.removeEventListener("popstate", onPopState);
+    return () => {
+      cleanupAutoplay();
+      window.removeEventListener("popstate", onPopState);
+    };
   }, []);
 
   const openDesign = (id) => {
@@ -131,7 +137,9 @@ export default function App() {
     const ActiveComponent = activeDesign.Component;
     return (
       <div className="relative min-h-screen">
-        <ActiveComponent />
+        <DesignLoader design={activeDesign}>
+          <ActiveComponent />
+        </DesignLoader>
         <div className="fixed bottom-4 left-4 z-[9998]">
           <button
             onClick={closeDesign}

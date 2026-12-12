@@ -541,7 +541,10 @@ export default function App() {
                 src={vid.video_url}
                 muted
                 playsInline
+                webkit-playsinline="true"
                 preload="auto"
+                disablePictureInPicture
+                data-autoplay={idx === trackIdx ? "true" : "false"}
                 onEnded={idx === trackIdx ? advanceFromRight : undefined}
                 className="h-[70vh] w-full object-cover md:h-[78vh]"
               />

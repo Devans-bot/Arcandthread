@@ -111,6 +111,9 @@ export default function VideoHero({ reducedMotion, onVideoPhaseChange }) {
           src={isMobile ? HERO_VIDEOS[0].mobileSrc : HERO_VIDEOS[0].src}
           muted
           playsInline
+          webkit-playsinline="true"
+          preload="auto"
+          disablePictureInPicture
           className="h-full w-full object-cover"
         />
       </section>
@@ -170,7 +173,9 @@ export default function VideoHero({ reducedMotion, onVideoPhaseChange }) {
                 muted
                 loop
                 playsInline
+                webkit-playsinline="true"
                 preload="auto"
+                disablePictureInPicture
                 className="h-full w-full object-cover"
               />
             </div>

@@ -488,6 +488,9 @@ export default function App() {
           muted
           loop
           playsInline
+          webkit-playsinline="true"
+          preload="auto"
+          disablePictureInPicture
           className="h-full w-full object-cover opacity-80"
         />
 
